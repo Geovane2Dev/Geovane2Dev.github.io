@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #f7f6f2;
-  --surface: #efede6;
-  --ink: #16161a;
-  --muted: #5a5a64;
-  --line: #d9d6cc;
-  --accent: #1d4ed8;
+  --bg: #f6f6f2;
+  --surface: #eeefe9;
+  --ink: #17191c;
+  --muted: #626770;
+  --line: #d9dcd5;
+  --accent: #315fe8;
+  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #101013;
-    --surface: #17171c;
-    --ink: #ececf1;
-    --muted: #9b9ba8;
-    --line: #2a2a32;
-    --accent: #8aa4ff;
-  }
+.dark {
+  --bg: #101215;
+  --surface: #181c20;
+  --ink: #eef0f4;
+  --muted: #a0a8b2;
+  --line: #2d343b;
+  --accent: #91aaff;
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -40,9 +40,32 @@ html {
 body {
   margin: 0;
   background: var(--bg);
+  background-image: radial-gradient(
+    ellipse at 50% -18rem,
+    color-mix(in srgb, var(--accent) 11%, transparent),
+    transparent 42rem
+  );
+  background-repeat: no-repeat;
   color: var(--ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+.hero-visual {
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 85% 20%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 48%),
+    var(--surface);
+}
+
+.hero-visual-grid {
+  z-index: -1;
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--line) 75%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--line) 75%, transparent) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
 }
 
 ::selection {

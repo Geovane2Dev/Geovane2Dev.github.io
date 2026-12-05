@@ -1,6 +1,6 @@
 # geovane2dd.github.io
 
-Personal portfolio of Geovane2dd, a developer working on open-source tools, self-hosted applications and systems programming. Live at [geovanedd.me](https://geovanedd.me).
+Personal portfolio of Geovane2dd, a developer working on open-source tools, self-hosted applications and systems programming. Live at [geovanedd.com](https://geovanedd.com).
 
 ## Stack
 
@@ -8,10 +8,12 @@ Personal portfolio of Geovane2dd, a developer working on open-source tools, self
 - React 19
 - TypeScript
 - Tailwind CSS 4
+- `next-themes` for system, light and dark modes
+- ESLint with the Next.js recommended rules
 
 ## Getting started
 
-Requires Node.js 20 or newer.
+Requires Node.js 20.19 or newer.
 
 ```bash
 git clone https://github.com/geovane2dd/geovane2dd.github.io.git
@@ -29,7 +31,7 @@ The site is served at http://localhost:3000.
 | `npm run dev`   | Start the development server     |
 | `npm run build` | Create a production build        |
 | `npm run start` | Serve the production build       |
-| `npm run lint`  | Run the linter                   |
+| `npm run lint`  | Run ESLint                       |
 
 ## Project layout
 

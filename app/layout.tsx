@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
 const geistSans = localFont({
@@ -17,7 +18,7 @@ const geistMono = localFont({
   preload: true,
 });
 
-const siteUrl  = "https://geovanedd.me";
+const siteUrl  = "https://geovanedd.com";
 const siteName = "Geovane2dd";
 const defaultTitle       = "Geovane2dd — Open-Source and Systems Developer";
 const defaultDescription = "Geovane2dd is a web developer crafting open-source tools and self-hosted applications with TypeScript, React and Next.js. Projects built for privacy, performance and developer experience.";
@@ -27,8 +28,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f6f2" },
-    { media: "(prefers-color-scheme: dark)", color: "#101013" },
+    { media: "(prefers-color-scheme: light)", color: "#f6f6f2" },
+    { media: "(prefers-color-scheme: dark)", color: "#101215" },
   ],
   colorScheme: "light dark",
 };
@@ -67,7 +68,7 @@ export const revalidate = 3600;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" dir="ltr">
+    <html lang="en" dir="ltr" suppressHydrationWarning>
       <head>
         <meta charSet="utf-8" />
         <link rel="icon"             href="/favicon.ico" sizes="any" />
@@ -84,11 +85,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           "description": defaultDescription,
         })}} />
       </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased`}
-        suppressHydrationWarning
-      >
-        {children}
+      <body className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased`}>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+        >
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );

@@ -244,4 +244,4 @@ User-agent: *
 Allow: /
 Crawl-delay: 1
 
-Sitemap: https://geovanedd.me/sitemap.xml
+Sitemap: https://geovanedd.com/sitemap.xml

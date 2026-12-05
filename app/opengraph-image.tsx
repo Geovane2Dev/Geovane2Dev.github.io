@@ -16,13 +16,13 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "#040409",
+          background: "#101215",
           color: "#ffffff",
         }}
       >
-        <div style={{ fontSize: 28, color: "#a78bfa", letterSpacing: 6 }}>GEOVANEDD.ME</div>
+        <div style={{ fontSize: 28, color: "#91aaff", letterSpacing: 6 }}>GEOVANEDD.COM</div>
         <div style={{ fontSize: 96, fontWeight: 800, marginTop: 24, lineHeight: 1.05 }}>Geovane2dd</div>
-        <div style={{ fontSize: 40, color: "#a1a1b5", marginTop: 24 }}>
+        <div style={{ fontSize: 40, color: "#a0a8b2", marginTop: 24 }}>
           Open-source tools, self-hosted apps and systems programming.
         </div>
       </div>
